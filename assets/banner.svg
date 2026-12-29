@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Zounoogo Kourita - Machine learning, brain-computer interfaces, IoT">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#134e4a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linejoin="round">
+    <path opacity="0.55" d="M0 232 L60 232 80 222 100 244 120 214 140 250 160 232 260 232 280 226 300 238 320 232 430 232 450 210 465 262 480 196 495 250 510 232 640 232 660 224 680 240 700 232 820 232 840 218 860 246 880 208 900 252 920 232 1040 232 1060 226 1080 238 1100 232 1200 232"/>
+    <path opacity="0.25" d="M0 262 Q30 248 60 262 T120 262 T180 262 T240 262 T300 262 T360 262 T420 262 T480 262 T540 262 T600 262 T660 262 T720 262 T780 262 T840 262 T900 262 T960 262 T1020 262 T1080 262 T1140 262 T1200 262"/>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="104" font-size="52" font-weight="700" fill="#f8fafc">Zounoogo Kourita</text>
+    <text x="66" y="150" font-size="24" fill="#99f6e4">Machine learning · Brain-computer interfaces · IoT</text>
+    <text x="66" y="184" font-size="18" fill="#94a3b8">From research questions to deployed services</text>
+  </g>
+</svg>
