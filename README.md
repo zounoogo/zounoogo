@@ -9,11 +9,11 @@
 
 ## About me
 
-I hold an MSc in Internet of Things & Big Data from INPT, Rabat (2026), after a BSc in Mathematics & Computer Science. I work on machine learning systems, from experiment design to a deployed API.
+I hold an MSc in Internet of Things & Big Data from INPT, Rabat (2026), after a BSc in Mathematics & Computer Science. I work on machine learning systems, from experiement design to a deployed API.
 
-- **Research interests:** brain-computer interfaces and EEG decoding, distribution shift, IoT security and post-quantum cryptography
-- **Looking for:** a PhD position, or a role as ML / AI engineer or data scientist
-- **Languages:** French, Mooré, English
+- Research interests: brain-computer interfaces and EEG decoding, distribution shift, IoT security and post-quantum cryptography
+- Looking for: a PhD position, or a role as ML / AI engineer or data scientist
+- Languages: French, Mooré, English
 
 ## Featured projects
 
